@@ -84,8 +84,8 @@ z-index: 2;
 .box3{
     color: white;
     background-color: 	#343434;
-    background-size: cover;
-    background-attachment: fixed;
+    /* background-size: cover; */
+    /* background-attachment: fixed; */
     width: 1265px;
     height: 85px;
     text-align: center;
@@ -107,7 +107,7 @@ z-index: 2;
     border-radius: 10px;
     position: sticky;
     left: 5px;
-    top: 100px;
+    top: 89px;
     z-index: 5;
 }
 /* box */
@@ -134,7 +134,7 @@ left: 10px;
     gap: 20px;
 
 }
-footer{
+.foot{
     height: 40px;
     background-color: #343434;
     text-align: center;
@@ -142,6 +142,7 @@ footer{
     justify-content: center;
     align-items: center;
     display: flex;
+    
 }
 
 
