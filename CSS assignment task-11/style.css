@@ -1,0 +1,287 @@
+/* head */
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #F4F5FA;
+}
+.hs1{
+    font-size: 60px;
+}
+.head{
+    padding: 40px;
+    height: 0px;
+    background-color: #17152C;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+
+}
+
+.one{
+    color: #FFFFFF;
+}
+.two{
+    color: #A78BFA;
+}
+.hd a, .p{
+    text-decoration: none;
+    color: #FFFFFF;
+    word-spacing: 20px;
+
+}
+/* -------------------------------------------------------------------- */
+/* sec1 */
+ .sec1{
+    height: 350px;
+background: linear-gradient(135deg, #291F4E, #6941C7);    
+color: #FFFFFF;
+display: flex;
+flex-direction: column;
+text-align: center;
+justify-content: center;
+font-size: 20px;
+ }
+ .but{
+     display: inline-block;
+    text-decoration: none;
+    background-color: #A78BFA;
+    color: white;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: 0.9s;
+ }
+ .but:hover {
+    background-color: #222831;
+    transform: scale(1.05);
+}
+
+ /*-------------------------------------------------------  */
+ /* sec2 */
+.sec2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.flexbox {
+      display: flex;
+    flex-direction: row;
+    justify-content: center;
+        text-align: center;
+gap: 50px;
+
+}
+.f1,.f2,.f3 {
+        background-color: #FFFFFF;
+        border-radius: 15px;
+ height: 250px;
+        width: 280px;
+font-size: 15px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.9s;
+    
+    border-top:5px solid transparent;
+} 
+.icon{
+    font-size: 60px;
+}
+.f1:hover,.f2:hover,.f3:hover{
+border-top: #6941C7;
+transform: translateY(-10px);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+    border-top:5px solid #6941C7;
+
+}
+/* ------------------------------------------------------------------------- */
+.sh3{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.sec3{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+.f{
+    border: 3px solid black;
+    background-color: #EDE9FE;
+    border-radius: 10px;
+    padding: 12px 25px;
+    transition: 0.3;
+}
+.s{
+    border: 3px solid black;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 12px 25px;
+    
+}
+.n{
+    border: 3px solid black;
+    background-color: #DCFCE7;
+    border-radius: 10px;
+    padding: 12px 25px;
+
+}
+.l{
+    border: 3px solid black;
+    background-color: #FCE7F3;
+    border-radius: 10px;
+    padding: 12px 25px;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.f:hover,.s:hover,.n:hover,.l:hover{
+ border: 3px solid blue;
+border-radius: 10px;
+transform: translateY(-10px);
+}
+/* --------------------------------------------------------------------------------- */
+/* sec4 */
+.sh4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.sec4{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+     
+
+}
+.h1,.h2,.h3{
+
+     width: 280px;
+    height: 220px;
+    border: 3px solid rgba(0,0,0,0.08);
+    border-radius: 19px;
+ background: linear-gradient(135deg, #8858EB, #352D80);
+    color: #FFFFFF;
+    align-content: center;                   
+}
+.h1,.h2,.h3{
+    display: grid;
+    transition: 0.4s;
+
+}
+.h1 h1,.h2 h1,.h3 h1, .h1 a,.h2 a,.h3 a{
+    grid-area: 1/1;
+    transition: 0.4s;
+}
+.h1 a,.h2 a,.h3 a{
+    opacity: 0;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+.h1:hover h1,
+.h2:hover h1, 
+.h3:hover h1{
+filter: blur(5px); 
+ opacity: 0;
+}
+.h1:hover,
+.h2:hover, 
+.h3:hover{
+    background: linear-gradient(135deg, #5830A5, #211653);
+
+}
+.h1:hover a,
+.h2:hover a, 
+.h3:hover a{
+ opacity: 1;
+}
+.sec4 a{
+    font-size: 30px;
+}
+
+/* ------------------------------------------------------------------------------ */
+/* sec5 */
+.sh5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.sec5 a{
+    display: inline-block;
+    text-align: center;
+    align-content: center;
+     text-decoration: none;
+     background-color: #222831;
+     color: #FFFFFF; 
+     padding: 12px 22px; 
+     margin: 8px;
+     border-radius:10px;   
+}
+.sec5{
+    display: flex;
+    justify-content: center;
+}
+
+.tooltip{ display: grid; 
+} 
+
+.tooltip a, .tooltip a::after{ 
+    grid-area: 1 / 1; 
+} 
+
+.tooltip a::after{ 
+content: "I am a CSS tooltip!"; 
+background-color: #8858EB; 
+color: white; 
+padding: 10px 12px;
+border-radius: 5px; 
+ opacity: 0;
+  visibility:hidden; 
+  transition: 0.3s; }
+
+.tooltip a:hover::after{ 
+opacity: 1;
+visibility: visible; }
+/* -------------------------------------------------------------------- */
+.sh6{
+      display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center
+
+}
+.sec6{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center ;
+    text-align: center;
+    gap: 10px;
+    margin:auto;
+}
+input{
+  width: 350px;
+    height: 30px;
+    border-radius: 5px;
+padding: 10px;
+}
+input:focus{
+  border: 3px solid blue;
+}
+/* --------------------------------------------------------------------------------------------- */
+footer{
+    display: flex;
+    justify-content: center;
+    background-color: #17152C;
+    color: #FFFFFF;
+}
+
+
+
